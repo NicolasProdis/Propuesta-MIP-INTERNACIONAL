@@ -65,7 +65,7 @@ const LoadingScreen: React.FC<LoadingScreenProps> = ({ onFinished }) => {
               cx="50%"
               cy="50%"
               r="48%"
-              stroke="#10b981"
+              stroke="#079c3c"
               strokeWidth="2"
               fill="none"
               strokeDasharray="300"
@@ -76,21 +76,21 @@ const LoadingScreen: React.FC<LoadingScreenProps> = ({ onFinished }) => {
           
           <div className="text-center">
             <span className="block font-impact text-4xl md:text-6xl text-white tracking-tighter italic">MIP</span>
-            <span className="block font-mono text-[10px] text-[#10b981] mt-1 font-bold">{progress}%</span>
+            <span className="block font-mono text-[10px] text-[#079c3c] mt-1 font-bold">{progress}%</span>
           </div>
         </div>
 
         {/* Technical Logs */}
         <div className="mt-16 text-center space-y-2">
           <div className="flex items-center justify-center space-x-3">
-             <span className="w-1.5 h-1.5 bg-[#10b981] rounded-full animate-pulse"></span>
+             <span className="w-1.5 h-1.5 bg-[#079c3c] rounded-full animate-pulse shadow-[0_0_8px_#079c3c]"></span>
              <p className="font-mono text-[9px] md:text-[11px] uppercase tracking-[0.4em] text-gray-500 min-w-[300px]">
                {statusMessages[statusIndex]}
              </p>
           </div>
           <div className="w-48 h-[1px] bg-white/5 mx-auto overflow-hidden relative">
             <div 
-              className="absolute inset-0 bg-[#10b981] transition-all duration-300"
+              className="absolute inset-0 bg-[#079c3c] transition-all duration-300"
               style={{ width: `${progress}%` }}
             ></div>
           </div>

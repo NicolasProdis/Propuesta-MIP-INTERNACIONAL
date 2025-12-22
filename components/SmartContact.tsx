@@ -12,7 +12,7 @@ const SmartContact: React.FC = () => {
             href="https://wa.me/yournumber" 
             target="_blank" 
             rel="noopener noreferrer"
-            className="flex items-center space-x-4 bg-[#25D366] text-white px-6 py-4 rounded-full shadow-2xl hover:scale-105 transition-all group"
+            className="flex items-center space-x-4 bg-[#079c3c] text-white px-6 py-4 rounded-full shadow-2xl hover:scale-105 transition-all group"
           >
             <span className="text-[10px] font-black uppercase tracking-widest">WhatsApp Directo</span>
             <div className="bg-white/20 p-2 rounded-full">
@@ -37,13 +37,13 @@ const SmartContact: React.FC = () => {
       <button 
         onMouseEnter={() => setIsExpanded(true)}
         onClick={() => setIsExpanded(!isExpanded)}
-        className={`w-16 h-16 rounded-full flex items-center justify-center transition-all duration-500 shadow-2xl ${isExpanded ? 'bg-black text-[#10b981] rotate-180' : 'bg-[#10b981] text-[#0a0a0a] hover:scale-110'}`}
+        className={`w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center transition-all duration-500 shadow-2xl ${isExpanded ? 'bg-black text-[#079c3c] rotate-180' : 'bg-[#079c3c] text-[#0a0a0a] hover:scale-110'}`}
       >
         {isExpanded ? (
-          <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" strokeWidth="2.5"></path></svg>
+          <svg className="w-7 h-7 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" strokeWidth="2.5"></path></svg>
         ) : (
           <div className="flex flex-col items-center">
-            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" strokeWidth="1.5"></path></svg>
+            <svg className="w-7 h-7 md:w-8 md:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" strokeWidth="1.5"></path></svg>
           </div>
         )}
       </button>

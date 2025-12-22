@@ -26,8 +26,8 @@ const App: React.FC = () => {
     if (isLoading) return;
 
     const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -20% 0px'
+      threshold: 0.05,
+      rootMargin: '0px 0px -10% 0px'
     };
 
     const revealObserver = new IntersectionObserver((entries) => {
@@ -42,14 +42,14 @@ const App: React.FC = () => {
     revealElements.forEach((el) => revealObserver.observe(el));
 
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 100);
+      setIsScrolled(window.scrollY > 50);
       
       const sections: Section[] = ['inicio', 'empresa', 'brochure', 'proyectos', 'servicios', 'maquinaria', 'trayectoria', 'equipo', 'contacto'];
       for (const section of sections) {
         const element = document.getElementById(section);
         if (element) {
           const rect = element.getBoundingClientRect();
-          if (rect.top <= 200 && rect.bottom >= 200) {
+          if (rect.top <= 250 && rect.bottom >= 250) {
             setActiveSection(section);
           }
         }
@@ -66,7 +66,7 @@ const App: React.FC = () => {
   const scrollTo = (id: Section) => {
     const element = document.getElementById(id);
     if (element) {
-      const offset = 90;
+      const offset = 80;
       const elementPosition = element.getBoundingClientRect().top + window.pageYOffset;
       window.scrollTo({
         top: elementPosition - offset,
@@ -76,7 +76,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#050505] min-h-screen selection:bg-[#10b981] selection:text-black">
+    <div className="bg-[#050505] min-h-screen selection:bg-[#079c3c] selection:text-black">
       {isLoading && <LoadingScreen onFinished={() => setIsLoading(false)} />}
       
       <div className={`transition-opacity duration-1000 ${isLoading ? 'opacity-0' : 'opacity-100'}`}>
@@ -85,14 +85,14 @@ const App: React.FC = () => {
         <main className="relative flex flex-col">
           <section id="inicio" className="z-10"><Hero scrollTo={scrollTo} /></section>
           
-          <section id="empresa" className="reveal-on-scroll py-20 bg-white"><About /></section>
-          <section id="brochure" className="reveal-on-scroll py-20 bg-gray-50"><Brochure /></section>
-          <section id="proyectos" className="reveal-on-scroll py-20 bg-[#0d0d0d]"><Projects /></section>
-          <section id="servicios" className="reveal-on-scroll py-20 bg-[#111]"><Services /></section>
-          <section id="maquinaria" className="reveal-on-scroll py-20 bg-[#050505]"><Machinery /></section>
-          <section id="trayectoria" className="reveal-on-scroll py-20 bg-white"><Trajectory /></section>
-          <section id="equipo" className="reveal-on-scroll py-20 bg-[#0a0a0a]"><Team /></section>
-          <section id="contacto" className="reveal-on-scroll py-20 bg-[#050505]"><Contact /></section>
+          <section id="empresa" className="reveal-on-scroll py-16 md:py-20 bg-white"><About /></section>
+          <section id="brochure" className="reveal-on-scroll py-16 md:py-20 bg-gray-50"><Brochure /></section>
+          <section id="proyectos" className="reveal-on-scroll py-16 md:py-20 bg-[#0d0d0d]"><Projects /></section>
+          <section id="servicios" className="reveal-on-scroll py-16 md:py-20 bg-[#111]"><Services /></section>
+          <section id="maquinaria" className="reveal-on-scroll py-16 md:py-20 bg-[#050505]"><Machinery /></section>
+          <section id="trayectoria" className="reveal-on-scroll py-16 md:py-20 bg-white"><Trajectory /></section>
+          <section id="equipo" className="reveal-on-scroll py-16 md:py-20 bg-[#0a0a0a]"><Team /></section>
+          <section id="contacto" className="reveal-on-scroll py-16 md:py-20 bg-[#050505]"><Contact /></section>
         </main>
 
         <Footer scrollTo={scrollTo} />
