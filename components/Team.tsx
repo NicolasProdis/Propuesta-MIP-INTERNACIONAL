@@ -3,11 +3,10 @@ import React, { useEffect, useRef, useState } from 'react';
 
 const team = [
   { role: "Director General", name: "Kai Mo" },
-  { role: "Directora de Compras e Importaciones", name: "Maryuri Zursibel Marin Mateus" },
   { role: "Directora Relaciones Institucionales", name: "Valentina Muñoz Pineda" },
-  { role: "Director Financiero y Contable", name: "Carlos Yohanny Heredia Hernandez" },
+  { role: "Director Administrativo", name: "Luis Gabriel Barajas Lamprea" },
   { role: "Director de Proyectos", name: "Julio Hernán Gomez Velez" },
-  { role: "Director Administrativo", name: "Luis Gabriel Barajas Lamprea" }
+  { role: "Director Financiero y Contable", name: "Carlos Yohanny Heredia Hernandez" }
 ];
 
 const Team: React.FC = () => {
@@ -23,45 +22,38 @@ const Team: React.FC = () => {
   }, []);
 
   return (
-    <section id="equipo" ref={sectionRef} className="py-20 md:py-32 bg-[#0a0a0a] relative overflow-hidden">
+    <section id="equipo" ref={sectionRef} className="py-24 md:py-40 bg-[#0a0a0a] relative overflow-hidden">
       {/* Background Image: High-end Workshop */}
-      <div className="absolute inset-0 opacity-[0.03]">
+      <div className="absolute inset-0 opacity-[0.02]">
         <img 
           src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop" 
           className="w-full h-full object-cover grayscale"
           alt="Workshop Background"
-          loading="lazy"
-          decoding="async"
         />
       </div>
 
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
-          <div className="lg:w-1/3">
-            <h2 className="text-[#079c3c] text-sm uppercase tracking-[0.5em] mb-4">Liderazgo</h2>
-            <h3 className="text-4xl md:text-5xl font-impact italic mb-8 uppercase tracking-wide">Organigrama Corporativo</h3>
-            <p className="text-gray-500 font-light leading-relaxed text-sm md:text-base">
-              Un equipo directivo altamente calificado que garantiza la transparencia, eficiencia y cumplimiento normativo en cada una de nuestras operaciones globales de maquinaria amarilla.
-            </p>
-            <div className="mt-8 md:mt-12 flex items-center space-x-4">
-              <div className="w-10 md:w-12 h-[1px] bg-[#079c3c]"></div>
-              <span className="text-[10px] uppercase tracking-[0.3em] text-[#079c3c] font-bold">MIP Executive</span>
+      <div className="container mx-auto px-6 relative z-10 max-w-7xl">
+        <div className="flex flex-col items-center text-center mb-24 reveal-on-scroll">
+          <h2 className="text-[#079c3c] text-xs uppercase tracking-[0.8em] mb-6 font-black">Liderazgo Corporativo</h2>
+          <h3 className="text-5xl md:text-8xl font-impact italic text-white leading-none uppercase tracking-tighter mb-8">Estructura <br /> <span className="text-white/10">Directiva.</span></h3>
+          <div className="h-[2px] w-24 bg-[#079c3c] mb-12"></div>
+          <p className="text-gray-400 font-light leading-relaxed max-w-2xl text-sm md:text-base italic uppercase tracking-widest">
+            "Garantizamos la transparencia, eficiencia y cumplimiento normativo en cada una de nuestras operaciones globales."
+          </p>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+          {team.map((member, idx) => (
+            <div 
+              key={idx} 
+              className={`group border-l border-white/5 pl-8 transition-all duration-1000 hover:border-[#079c3c] ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-12'}`}
+              style={{ transitionDelay: `${idx * 150}ms` }}
+            >
+              <h4 className="text-[10px] uppercase tracking-[0.4em] text-[#079c3c] mb-3 font-black group-hover:tracking-[0.5em] transition-all">{member.role}</h4>
+              <p className="text-xl md:text-2xl font-impact text-white tracking-wider uppercase italic group-hover:text-[#079c3c] transition-colors">{member.name}</p>
+              <div className="mt-6 w-12 h-[1px] bg-white/10 group-hover:w-full transition-all duration-1000"></div>
             </div>
-          </div>
-          
-          <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-8 lg:gap-y-10">
-            {team.map((member, idx) => (
-              <div 
-                key={idx} 
-                className={`group border-l border-white/10 pl-6 md:pl-8 transition-all duration-1000 hover:border-[#079c3c] ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-12'}`}
-                style={{ transitionDelay: `${idx * 100}ms` }}
-              >
-                <h4 className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] text-[#079c3c] mb-2 font-bold group-hover:tracking-[0.4em] transition-all">{member.role}</h4>
-                <p className="text-lg md:text-xl font-medium text-white group-hover:text-white transition-colors">{member.name}</p>
-                <div className="mt-4 w-0 h-[1px] bg-[#079c3c]/30 group-hover:w-full transition-all duration-700"></div>
-              </div>
-            ))}
-          </div>
+          ))}
         </div>
       </div>
     </section>

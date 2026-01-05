@@ -20,8 +20,8 @@ const Projects: React.FC = () => {
           <div className="p-1 bg-gradient-to-br from-white/5 to-transparent border border-white/5 group relative overflow-hidden reveal-on-scroll">
             <div className="h-[350px] md:h-[450px] lg:h-[600px] overflow-hidden relative">
               <img 
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=2070&auto=format&fit=crop" 
-                alt="Infraestructura Metro Bogota Maquinaria" 
+                src="https://i.postimg.cc/Y03R2s2j/IMG_7360.jpg" 
+                alt="Proyecto Metro de Bogotá - MIP Internacional Trading SAS" 
                 className="w-full h-full object-cover grayscale opacity-40 group-hover:scale-110 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-[2000ms]" 
                 loading="lazy"
                 decoding="async"
@@ -42,8 +42,8 @@ const Projects: React.FC = () => {
           <div className="p-1 bg-gradient-to-br from-white/5 to-transparent border border-white/5 group relative overflow-hidden reveal-on-scroll delay-200">
             <div className="h-[350px] md:h-[450px] lg:h-[600px] overflow-hidden relative">
               <img 
-                src="https://images.unsplash.com/photo-1590487988256-9ed24133863e?q=80&w=2070&auto=format&fit=crop" 
-                alt="Mega Viaduct Construction" 
+                src="https://i.postimg.cc/FH1MqjGb/IMG-7388.jpg" 
+                alt="Vías de 4ta Generación - Mega Proyectos MIP" 
                 className="w-full h-full object-cover grayscale opacity-40 group-hover:scale-110 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-[2000ms]" 
                 loading="lazy"
                 decoding="async"
@@ -63,20 +63,32 @@ const Projects: React.FC = () => {
 
         {/* Technical Mosaic / Detail Gallery */}
         <div className="mt-20 md:mt-32 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
-          <div className="group relative overflow-hidden h-[250px] md:h-[300px] border border-white/5 reveal-on-scroll">
-            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=2070&auto=format&fit=crop" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000" alt="Detail 1" />
-            <div className="absolute inset-0 bg-black/60 group-hover:bg-black/20 flex items-end p-6 md:p-8">
+          <div className="group relative overflow-hidden h-[250px] md:h-[300px] border border-white/5 reveal-on-scroll bg-white">
+            <img 
+              src="https://i.postimg.cc/m2vVSCcC/Mesa_de_trabajo_14.png" 
+              className="w-full h-full object-contain md:object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000" 
+              alt="Armado Estructural - MIP Graphic" 
+            />
+            <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 flex items-end p-6 md:p-8">
               <span className="text-[9px] md:text-[10px] uppercase tracking-[0.4em] font-black text-[#079c3c]">01 // ARMADO ESTRUCTURAL</span>
             </div>
           </div>
           <div className="group relative overflow-hidden h-[250px] md:h-[300px] border border-white/5 reveal-on-scroll delay-100">
-            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?q=80&w=2070&auto=format&fit=crop" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000" alt="Detail 2" />
+            <img 
+              src="https://i.postimg.cc/VN3B1bMS/IMG-7363.jpg" 
+              className="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-1000" 
+              alt="Movimiento de Tierras - Operación MIP" 
+            />
             <div className="absolute inset-0 bg-black/60 group-hover:bg-black/20 flex items-end p-6 md:p-8">
               <span className="text-[9px] md:text-[10px] uppercase tracking-[0.4em] font-black text-[#079c3c]">02 // MOVIMIENTO DE TIERRAS</span>
             </div>
           </div>
           <div className="group relative overflow-hidden h-[250px] md:h-[300px] border border-white/5 reveal-on-scroll delay-200">
-            <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?q=80&w=2070&auto=format&fit=crop" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000" alt="Detail 3" />
+            <img 
+              src="https://i.postimg.cc/rpCnhJ7K/Whats-App-Image-2025-12-23-at-12-22-08.jpg" 
+              className="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-1000" 
+              alt="Topografía Láser - Ingeniería MIP" 
+            />
             <div className="absolute inset-0 bg-black/60 group-hover:bg-black/20 flex items-end p-6 md:p-8">
               <span className="text-[9px] md:text-[10px] uppercase tracking-[0.4em] font-black text-[#079c3c]">03 // TOPOGRAFÍA LÁSER</span>
             </div>

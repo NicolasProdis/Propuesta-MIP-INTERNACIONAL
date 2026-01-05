@@ -30,8 +30,12 @@ const Brochure: React.FC = () => {
                    <p className="text-xs md:text-sm text-gray-500 font-light italic">"Entregamos eficiencia, no solo máquinas."</p>
                 </div>
               </div>
-              <div className="relative group overflow-hidden shadow-2xl rounded-sm">
-                <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?q=80&w=2070&auto=format&fit=crop" className="w-full h-64 md:h-full object-cover grayscale transition-all duration-[2s] group-hover:grayscale-0 group-hover:scale-110" alt="Executive Leadership" />
+              <div className="relative group overflow-hidden shadow-2xl rounded-sm bg-white">
+                <img 
+                  src="https://i.postimg.cc/MKCtYVct/Mesa_de_trabajo_16.png" 
+                  className="w-full h-64 md:h-full object-contain md:object-cover transition-all duration-[2s] group-hover:scale-105" 
+                  alt="Filosofía Corporativa MIP" 
+                />
               </div>
             </div>
           </div>
